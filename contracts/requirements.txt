@@ -1,0 +1,5 @@
+pyteal>=0.20.1
+beaker-pyteal>=1.0.0
+algosdk>=2.4.0
+pytest>=7.0.0
+python-dotenv>=1.0.0

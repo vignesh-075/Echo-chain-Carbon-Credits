@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "ecochain-carbon-credits",
+  "version": "1.0.0",
+  "description": "A Revolutionary Decentralized Carbon Credit Marketplace on Algorand",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "deploy-contracts": "cd contracts && python deploy.py",
+    "test": "cd contracts && python -m pytest tests/"
+  },
+  "keywords": [
+    "algorand",
+    "web3",
+    "carbon-credits",
+    "nft",
+    "sustainability",
+    "blockchain"
+  ],
+  "author": "EcoChain Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
